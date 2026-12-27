@@ -65,15 +65,15 @@ description: Personal site of Rustom – OSINT, CTI, digital investigations and 
     </div>
 
     <div class="card">
-      <h3>The power of observation and search engines</h3>
-      <p>Geolocating Images (TryHackMe CTF Challenge) without using reverse image search engines.</p>
-      <a href="https://medium.com/the-first-digit/the-power-of-observation-and-search-engine-d1425e1fbd4b" target="_blank" rel="noopener">Read More →</a>
+      <h3>Build your local cybersecurity homelab for free with Wazuh. (Part 1)</h3>
+      <p>This guide will set you up to be ready for exploring most of the attack scenarios in the Wazuh proof of concept guide and learn what defense through integration you can use against them.</p>
+      <a href="https://medium.com/the-first-digit/build-your-local-cybersecurity-homelab-for-free-with-wazuh-part-1-7f6f31e41f6a" target="_blank" rel="noopener">Read More →</a>
     </div>
 
     <div class="card">
-      <h3>Open Source Intelligence Cycle: Planning stage — Preparing the environment</h3>
-      <p>Every investigation starts with planning and preparation. This includes setting up a separate environment for the investigation.</p>
-      <a href="https://medium.com/the-first-digit/open-source-intelligence-cycle-planning-stage-preparing-the-environment-d59b95d7d4d1" target="_blank" rel="noopener">Read More →</a>
+      <h3>The power of observation and search engines</h3>
+      <p>Geolocating Images (TryHackMe CTF Challenge) without using reverse image search engines</p>
+      <a href="https://medium.com/the-first-digit/the-power-of-observation-and-search-engine-d1425e1fbd4b" target="_blank" rel="noopener">Read More →</a>
     </div>
 
   </div>
