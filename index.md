@@ -21,37 +21,6 @@ description: Personal site of Rustom – OSINT, CTI, digital investigations and 
 </section>
 
 <section>
-  <h2>Homelab</h2>
-  <p style="color: var(--text-muted); margin-bottom: 1.5rem;">
-    {% include homelab.md %}
-  </p>  
-  <div class="homelab-image">
-    <img
-       src="{{ '/assets/images/Current_homelab_with_SOAR.drawio.png' | relative_url }}"
-       alt="Homelab diagram: Windows Server 2022, Windows 10 Client, OPNsense Firewall, Kali Linux, Windows 11, ChromeOS, MacOS, Tails, GNS3 VM, OpenWRT"
-       loading="lazy"
-    >
-  </div>
-</section>
-
-<section>
-  <h2>My Approach to AI</h2>
-  <p style="color: var(--text-muted); margin-bottom: 1.5rem;">
-    I treat AI as a practical research and problem-solving partner, not a black box. When I’m exploring or trying to solve something, I start with a clear search on Obsidian local instance, 
-     move on to online AI models (Grok, ChatGPT, etc.) whenever the documentation feels incomplete or does not exist (yet). Then I actually apply what I’ve learned, test it in a controlled 
-     virtual machine, and adjust based on whether it works. The cycle is simple and intentional: check if already documented → researh with different AIs when needed → verify → test → apply →
-     refine and document again. It keeps the whole process grounded, transparent, and always getting a little better.
-  </p>  
-  <div class="homelab-image">
-    <img
-       src="{{ '/assets/images/My_Approach_to_AI_with_Ollama.drawio_refine.png' | relative_url }}"
-       alt="My Current approach to AI"
-       loading="lazy"
-    >
-  </div>
-</section>
-
-<section>
   <h2>Blog</h2>
   <p style="color var (--text-muted); margin-bottom: 1.5rem;">
     Join me on an insightful journey into open-source intelligence, operational security, computer security, and general IT.
@@ -86,6 +55,37 @@ description: Personal site of Rustom – OSINT, CTI, digital investigations and 
     Get notified via email whenever I publish a new story on Medium.
   </p>
   <a href="https://medium.com/@b4h4w/subscribe" class="btn" target="_blank" rel="noopener">Subscribe →</a>
+</section>
+
+<section>
+  <h2>Homelab</h2>
+  <p style="color: var(--text-muted); margin-bottom: 1.5rem;">
+    {% include homelab.md %}
+  </p>  
+  <div class="homelab-image">
+    <img
+       src="{{ '/assets/images/Current_homelab_with_SOAR.drawio.png' | relative_url }}"
+       alt="Homelab diagram: Windows Server 2022, Windows 10 Client, OPNsense Firewall, Kali Linux, Windows 11, ChromeOS, MacOS, Tails, GNS3 VM, OpenWRT"
+       loading="lazy"
+    >
+  </div>
+</section>
+
+<section>
+  <h2>My Approach to AI</h2>
+  <p style="color: var(--text-muted); margin-bottom: 1.5rem;">
+    I treat AI as a practical research and problem-solving partner, not a black box. When I’m exploring or trying to solve something, I start with a clear search on Obsidian local instance, 
+     move on to online AI models (Grok, ChatGPT, etc.) whenever the documentation feels incomplete or does not exist (yet). Then I actually apply what I’ve learned, test it in a controlled 
+     virtual machine, and adjust based on whether it works. The cycle is simple and intentional: check if already documented → researh with different AIs when needed → verify → test → apply →
+     refine and document again. It keeps the whole process grounded, transparent, and always getting a little better.
+  </p>  
+  <div class="homelab-image">
+    <img
+       src="{{ '/assets/images/My_Approach_to_AI_with_Ollama.drawio_refine.png' | relative_url }}"
+       alt="My Current approach to AI"
+       loading="lazy"
+    >
+  </div>
 </section>
 
 <section>
